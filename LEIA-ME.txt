@@ -1,0 +1,11 @@
+GYM PROGRESS PRO - PWA COMPLETO V10
+
+Mudanças:
+- Descanso aparece como Desc no calendário
+- Cardio aparece como Card no calendário
+- Fonte reduzida automaticamente para caber no quadrado
+- Comentários do treino/sessão ao finalizar
+- Comentários aparecem no resumo, histórico e exportação CSV
+
+Suba os arquivos soltos:
+index.html, manifest.json, service-worker.js, icon-192.png, icon-512.png
